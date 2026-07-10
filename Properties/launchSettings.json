@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "UITestRepro (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "UITestRepro (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
